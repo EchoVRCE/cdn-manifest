@@ -33,6 +33,10 @@
       "sha256": "37bf2a4c41a82c372501642560a71ee9455197c3f07a32e6c6d37c03bab5f90c",
       "notes": "Cosmetics: Tags only (PC)"
     },
+    "pc/prod/cosmetic-tag.zip": {
+      "sha256": "37bf2a4c41a82c372501642560a71ee9455197c3f07a32e6c6d37c03bab5f90c",
+      "notes": "Cosmetics: Tags only (PC)"
+    },
     "pc/dev/posters.zip": {
       "sha256": "ece69520eae1cbb6415db0b5998e52d4c000fe3d7e81e4be71d2e4ec07bb9992",
       "notes": "Lobby posters (PC): Echo Combat main poster on every lobby board"
@@ -54,6 +58,10 @@
       "notes": "Cosmetics (Quest)"
     },
     "quest/dev/cosmetic-tag.zip": {
+      "sha256": "aab4a3de61624531319dd4ddfe97fe9834ba9e23b50de77d942c0e7ac55ba4ba",
+      "notes": "Cosmetics for tags (Quest)"
+    },
+    "quest/prod/cosmetic-tag.zip": {
       "sha256": "aab4a3de61624531319dd4ddfe97fe9834ba9e23b50de77d942c0e7ac55ba4ba",
       "notes": "Cosmetics for tags (Quest)"
     },
