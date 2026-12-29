@@ -30,11 +30,11 @@
       "notes": "Cosmetics: Lone Echo chassis, item fixes, EML tags (PC)"
     },
     "pc/dev/cosmetic-tag.zip": {
-      "sha256": "37bf2a4c41a82c372501642560a71ee9455197c3f07a32e6c6d37c03bab5f90c",
+      "sha256": "7030d405da41391942f7abbab011349f5d9a4935547779188b3aec814ba62d5d",
       "notes": "Cosmetics: Tags only (PC)"
     },
     "pc/prod/cosmetic-tag.zip": {
-      "sha256": "7030d405da41391942f7abbab011349f5d9a4935547779188b3aec814ba62d5d",
+      "sha256": "37bf2a4c41a82c372501642560a71ee9455197c3f07a32e6c6d37c03bab5f90c",
       "notes": "Cosmetics: Tags only (PC)"
     },
     "pc/dev/posters.zip": {
