@@ -30,7 +30,7 @@
       "notes": "Cosmetics: Lone Echo chassis, item fixes, EML tags (PC)"
     },
     "pc/dev/cosmetic-tag.zip": {
-      "sha256": "37bf2a4c41a82c372501642560a71ee9455197c3f07a32e6c6d37c03bab5f90c",
+      "sha256": "7030d405da41391942f7abbab011349f5d9a4935547779188b3aec814ba62d5d",
       "notes": "Cosmetics: Tags only (PC)"
     },
     "pc/prod/cosmetic-tag.zip": {
@@ -58,7 +58,7 @@
       "notes": "Cosmetics (Quest)"
     },
     "quest/dev/cosmetic-tag.zip": {
-      "sha256": "aab4a3de61624531319dd4ddfe97fe9834ba9e23b50de77d942c0e7ac55ba4ba",
+      "sha256": "400fa2745374ace71cbe696e18c9f11bfb5555176f21e7927b5fb84388fafd75",
       "notes": "Cosmetics for tags (Quest)"
     },
     "quest/prod/cosmetic-tag.zip": {
