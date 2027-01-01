@@ -1,6 +1,6 @@
 # Publishing Guidelines & Information
 For security reasons, the CDN staging link used by EchoVRCE is kept private.
-<br>If you'd like to understand how the CDN works, see https://github.com/echo-vrce/EchoVR-CDN-Publisher.
+<br>If you'd like to understand how the CDN works, see https://github.com/EchoVRCE/EchoVR-CDN-Publisher.
 
 - Files in `/base` should not be updated. These are intended to be kept as a baseline (e.g., a stock DLL)
 - Push to `/dev` FIRST.
